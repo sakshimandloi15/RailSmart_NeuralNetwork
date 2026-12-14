@@ -1,0 +1,37 @@
+{
+  "best_model": "ANN-Deep",
+  "categories": [
+    "MEX",
+    "PAS",
+    "RAJ",
+    "SHT",
+    "SUF",
+    "UNKNOWN",
+    "VNDB"
+  ],
+  "zones": [
+    "CR",
+    "ECOR",
+    "ECR",
+    "ER",
+    "NCR",
+    "NE",
+    "NFR",
+    "NR",
+    "NWR",
+    "SCR",
+    "SECR",
+    "SER",
+    "SR",
+    "SWR",
+    "UNKNOWN",
+    "WCR",
+    "WR"
+  ],
+  "seq": [
+    2,
+    47
+  ],
+  "n_rows": 176089,
+  "n_features_encoded": 27
+}
